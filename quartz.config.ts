@@ -8,8 +8,8 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
-    pageTitleSuffix: "",
+    pageTitle: "My Knowledge Vault",
+    pageTitleSuffix: " | Notes",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
